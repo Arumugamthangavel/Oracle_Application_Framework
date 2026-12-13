@@ -1,0 +1,7 @@
+## Configure the button Rendered properties
+
+  In AnyPG, select each button, item or region in JDeveloper and set its
+  Rendered property to the matching Boolean attribute.
+
+i.e(this is for approval button)
+${oa.TransientVO.ShowApprove}
